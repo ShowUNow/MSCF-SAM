@@ -1,0 +1,40 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.ipynb_checkpoints/
+
+# Data & weights (too large for version control)
+checkpoints/
+downloads/
+raw_data/
+prepared_data/
+data_demo/
+generated_prompts/
+prepareed_prompts/
+logs/
+
+# Model directory: ignore everything (weights + docs)
+models/
+
+# Prompt cache files written by test.py at repo root
+/*_prompt.json
+
+# Large binaries
+*.pth
+*.pt
+*.ckpt
+*.nii
+*.nii.gz
+*.h5
+*.npz
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Local environments / toolchains
+.conda-envs/
